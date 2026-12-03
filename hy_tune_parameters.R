@@ -11,7 +11,7 @@
 
 
 # ---- STEP 1: your folder (the one that contains DH-model/ and the ssp csv files)
-my_folder <- "/Users/cookcook/Documents/LundUniversity/BERN03/wood/"
+my_folder <- "C:/Users/12532/Documents/GitHub/wood/"
 
 
 # ---- Load the model, the default parameters and the Malmö climate (no need to change)

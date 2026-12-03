@@ -7,7 +7,13 @@
 # this example script assumes that you have the DH-model already installed, 
 # and the climate data downloaded to a folder of your choosing
 
-your_folder <- "/Users/annemarie/Library/CloudStorage/OneDrive-LundUniversity/5_Teaching/BERN03/ProjectIII/forcing_data/2_processed/"
+your_folder <- "C:/Users/12532/Documents/GitHub/wood/"
+# load the function
+source(paste0(your_folder,"DH-model/R/run_DH_model.R"))
+
+#data and example forcing and parameters
+load(paste0(your_folder,"DH-model/data/DH_model_ins.rda"))
+
 # replace with your own forcing data path:
 path.forcing <- paste0(your_folder,"ssp126.csv")
 #path.forcing <- paste0(your_folder,ssp370.csv")
@@ -91,7 +97,8 @@ plot(cumsum(Malmö$Incr*2), col = Malmö$years-2014,ylab= "Cumulative increment 
 
 
 #### Tree grows too much during baseline period: what parameters would be useful/sensible(!) to change, in order to obtain roughly 1.5 meter during the baseline period?
-params_update <-  #put the updated parameter set here
+params_update<-DH_model_ins$Parameters$best
+params_update[1:4] <- c(3.5, 0.6, 0.92, 0.10)
 
 #rerun with updated parameters:
 Malmö <-  run_DH_model(Tair = Malmö_clim$Temp[idx_bl],

@@ -10,7 +10,7 @@
 library(dplyr) # install the package if necessary, it is used later for easier data handling
 
 # change this folder to your own local folder:
-your_folder <- "/Users/cookcook/Documents/LundUniversity/BERN03/wood/DH-model/"
+your_folder <- "C:/Users/12532/Documents/GitHub/wood/DH-model"
 
 # load the function
 source(paste0(your_folder,"/R/run_DH_model.R"))
